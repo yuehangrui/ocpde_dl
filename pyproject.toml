@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dl-ocp-experiments"
+version = "0.1.0"
+description = "Deep learning experiments for PDE-constrained optimal control"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = [
+    "fem*",
+    "krylov*",
+    "pinn*",
+    "neural_operator*",
+    "data_gen*",
+    "constrained_operator*",
+    "rb_dino*",
+    "eval*",
+    "iuzawa_net*",
+    "hybrid_inuzawa*",
+    "pdol*",
+    "dl_experiments*",
+    "utils*",
+]
